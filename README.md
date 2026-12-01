@@ -1,0 +1,2 @@
+# memcardsPolicy
+Politica app MemCards
